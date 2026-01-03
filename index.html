@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css"
+      integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Pet Haven</title>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-white">
+      <a class="navbar-brand text-danger" href="#">Pet Haven 🐾</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-toggle="collapse"
+        data-target="#content"
+        aria-controls="content"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="content">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#">Adopt Me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#story">Our Story</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Section: adopt -->
+    <section id="adopt" class="mt-5 pt-5">
+      <div class="container">
+        <h1 class="text-center text-danger display-3">Pet Haven 🐾</h1>
+        <h3 class="text-center mb-3">Adopt Me ❤️</h3>
+        <div class="row ml-3">
+          <!-- Button group -->
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn btn-outline-secondary active">
+              <input
+                class="select"
+                type="radio"
+                name="all"
+                autocomplete="off"
+                checked
+              />
+              All
+            </label>
+            <label class="btn btn-outline-secondary">
+              <input
+                class="select"
+                type="radio"
+                name="cat"
+                autocomplete="off"
+              />
+              Cats
+            </label>
+            <label class="btn btn-outline-secondary">
+              <input
+                class="select"
+                type="radio"
+                name="dog"
+                autocomplete="off"
+              />
+              Dogs
+            </label>
+            <label class="btn btn-outline-secondary">
+              <input
+                class="select"
+                type="radio"
+                name="reptile"
+                autocomplete="off"
+              />
+              Reptiles
+            </label>
+            <label class="btn btn-outline-secondary">
+              <input
+                class="select"
+                type="radio"
+                name="others"
+                autocomplete="off"
+              />
+              Others
+            </label>
+          </div>
+        </div>
+
+        <!-- Animals -->
+        <div class="row">
+          <!-- Kitty cat -->
+          <div class="col-md-6 col-lg-4 my-2 item cat">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fmichael-sum-LEpfefQf4rU-unsplash.jpg?v=1635925489622"
+                alt="Kitty cat"
+              />
+              <div class="card-body">
+                <p class="card-text">Kitty, cat</p>
+                <h5 class="card-title">Hi, bye.</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zoe the cat -->
+          <div class="col-md-6 col-lg-4 my-2 item cat">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fcyrus-chew-Dl39g6QhOIM-unsplash.jpg?v=1635925489341"
+                alt="Zoe the cat"
+              />
+              <div class="card-body">
+                <p class="card-text">Zoe, cat</p>
+                <div class="d-flex justify-content-between">
+                  <h5 class="card-title">Are you holding my food?</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hunter the dog -->
+          <div class="col-md-6 col-lg-4 my-2 item dog">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fsergey-semin-VQPD1fc_Y8g-unsplash.jpg?v=1635925490121"
+                alt="Hunter the dog"
+              />
+              <div class="card-body">
+                <p class="card-text">Hunter, dog</p>
+                <div class="d-flex justify-content-between">
+                  <h5 class="card-title">Can we go play outside?</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cooper the dog -->
+          <div class="col-md-6 col-lg-4 my-2 item dog">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fcharles-deluvio-pOUA8Xay514-unsplash.jpg?v=1635925489058"
+                alt="Cooper the dog"
+              />
+              <div class="card-body">
+                <p class="card-text">Cooper, dog</p>
+                <div class="d-flex justify-content-between">
+                  <h5 class="card-title">I'm cute and I know it.</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Plabo the hamster -->
+          <div class="col-md-6 col-lg-4 my-2 item others">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fricky-kharawala-adK3Vu70DEQ-unsplash.jpg?v=1635925488201"
+                alt="Plabo the hamster"
+              />
+              <div class="card-body">
+                <p class="card-text">Plabo, hamster</p>
+                <div class="d-flex justify-content-between">
+                  <h5 class="card-title">Nom, nom, nom.</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gus the hedgehog -->
+          <div class="col-md-6 col-lg-4 my-2 item others">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fliudmyla-denysiuk-iJ9o00UeAWk-unsplash.jpg?v=1635925489721"
+                alt="Gus the hedgehog"
+              />
+              <div class="card-body">
+                <p class="card-text">Gus, hedgehog</p>
+                <div class="d-flex justify-content-between">
+                  <h5 class="card-title">
+                    I love parties but I'm also an introvert.
+                  </h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Oogway the turtle -->
+          <div class="col-md-6 col-lg-4 my-2 item reptile">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fjose-ruales-IoR7WpZPNwM-unsplash.jpg?v=1636011429453"
+                alt="Oogway the turtle"
+              />
+              <div class="card-body">
+                <p class="card-text">Oogway, turtle</p>
+                <div class="d-flex justify-content-between">
+                  <h5 class="card-title">I'm master of funny quotes.</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Toothless the gecko -->
+          <div class="col-md-6 col-lg-4 my-2 item reptile">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fverdian-chua-68hC4vYTSFo-unsplash.jpg?v=1635925488908"
+                alt="Toothless the gecko"
+              />
+              <div class="card-body">
+                <p class="card-text">Toothless, gecko</p>
+                <div class="d-flex justify-content-between">
+                  <h5 class="card-title">Meep!</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: story -->
+    <section id="story" class="w-75 mt-5 pt-5 mx-auto">
+      <div class="container">
+        <h1 class="text-center mt-5 display-3">
+          Welcome to <span class="text-danger">Pet Haven 🐾</span>
+        </h1>
+        <img
+          class="w-100"
+          src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2FpetGroup.jpeg?v=1636010137377"
+          alt="cover photo"
+        />
+      </div>
+      <div class="container mt-5">
+        <div class="row">
+          <div class="col-md-6">
+            <h1 class="display-4">Our Story</h1>
+            <p>
+              Hi, my name is Cupcake and I'm in charge of Pet Haven. This is a
+              peaceful shelter for all kinds of domestic animals. Here we
+              provide unlimited food and care to our loving kind.
+            </p>
+            <p>
+              We love humans too! We often organise parties so that every one
+              can
+              <del>pet me</del> enjoy and meet new friends. But I demand you to
+              pet me when you come by ㅋㅋ ❤️
+            </p>
+          </div>
+          <div class="col-md-6">
+            <img
+              class="w-100"
+              src="https://cdn.glitch.me/705d91f3-6715-400e-8a85-5de90eef012d%2Fraoul-droog-yMSecCHsIBc-unsplash.jpg?v=1636009284025"
+              alt="cupcake, the boss"
+            />
+            <p class="text-right mt-1">
+              <span class="font-weight-bold">Cupcake</span>,
+              <span class="font-italic">the boss</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="page-footer font-small bg-danger">
+      <div class="text-white text-center py-3">© Pet Haven</div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-Piv4xVNRyMGpqkS2by6br4gNJ7DXjqk09RmUpJ8jgGtD7zP9yug3goQfGII0yAns"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

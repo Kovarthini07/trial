@@ -1,0 +1,4 @@
+html {
+  /* the page will scroll smoothly when nav-link is clicked */
+  scroll-behavior: smooth;
+}
